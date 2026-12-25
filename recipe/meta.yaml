@@ -3,7 +3,7 @@
 
 package:
   name: r-paralleldist
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b38bb8f4bbad025686a1b8d9fde4aa439f8012d39aab1048adc95ae27485196f
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
